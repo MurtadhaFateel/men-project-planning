@@ -52,10 +52,10 @@ Come up with three potential project ideas:
 ## 2. Choose a Project
 
 **What is your application about?**
-Maintenance request portal is portal where a user can request services for their daily maintenance needs at their home/apartment. Users can leave comments on the services used.
+Maintenance request portal is portal where a user can request services for their daily maintenance needs at their apartment complex. Users can leave comments on the services used.
 
 **Who would use your application?**
-People with properties such as houses, apartments, any place where people needs something to get fixed at their property.
+People with live apartments, any place where people needs something to get fixed at their property.
 
 **What problem does your application solve, or what does it help users accomplish?**
 It provides maintenance services for home/apartment owners upon selecting the service.
@@ -120,22 +120,22 @@ For example:
 - service description - string 
 - service price — Number
 
-Your fields:
+Your fields: Service
 
-- 
-- 
-- 
-- 
-- 
+- Service Name: String (Ac, Water pipes, etc..) 
+- Apartment number
+- Resident name (User)
+- Date/time of booking for Maintenance service: Date
+- Service completed: Boolean
 
-### Your Second Additional Schema
+### Your Second Additional Schema: FEEDBACK
 
 **What details do you need to store?**
 
--
--
--
--
+- Text: String 
+- Rating - number
+- author - String 
+- 
 -
 
 ## 4. Think About Your User Schema 
@@ -158,7 +158,7 @@ Keep the existing username and password fields, but feel free to add more!
 
 **What additional information, if any, would you like to store about your users? (Put NONE if you don't want to change the User schema at all)**
 
--
+- n/a
 
 **Would your application benefit from different user roles?**
 n/a
@@ -195,16 +195,15 @@ Your application must have full CRUD functionality for at least one of your addi
 - **Delete:** Remove existing data.
 
 **Which model will have full CRUD functionality?**
-
+- Service name - Create 
 
 **What actions should require a user to be signed in?**
-
-
+- Create
+- read
+- Update
+- Delete
 
 ## 7. Choose a Visual Theme
-
-
-
 
 **Which style would suit your application?**
 - Minimal and modern
@@ -213,7 +212,7 @@ Your application must have full CRUD functionality for at least one of your addi
 - Sage Green
 
 **Are there any websites or applications that inspire you?**
-
+- Craiglist
 
 You do not need to create a wireframe or choose exact colors yet.
 
@@ -241,7 +240,7 @@ You don't need to know how these services work yet. Keep in mind that some publi
 
 **Are there any additional features or APIs you would be interested in exploring?**
 
--
+- N/A
 -
 
 **How would these features benefit your application's users?**
