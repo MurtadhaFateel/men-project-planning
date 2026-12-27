@@ -265,5 +265,4 @@ Write three possible user stories for your application.
 If you are considering multiple user roles, remember to think about each type of user.
 
 1. Landlord
-2.
-3.
+2. Tenant
